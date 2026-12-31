@@ -1,4 +1,5 @@
 Active Directory Lab (with PowerShell)
+Full Series: https://youtube.com/playlist?list=PLddvvZA4jsOk&si=WrVld2H76hL_7ofj
 
 Overview
 - This project demonstrates the deployment and configuration of an Active Directory environment using Windows Server 2025 and Windows 11 Enterprise in Oracle VirtualBox. The lab simulates a small organizational network and includes domain controller configuration, network services, PowerShell user automation, and domain authentication.
